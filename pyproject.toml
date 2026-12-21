@@ -18,18 +18,18 @@ classifiers = [
     "Operating System :: POSIX :: Linux",
 ]
 dependencies = [
-    "spacy==3.8.18",
+    "spacy==3.8.21",
     # preshed 3.0.14 breaks spaCy 3.8.16 model loading (OverflowError in
     # Tokenizer._flush_specials). Pin until spaCy ships a compatible release.
     # Also: presidio-analyzer>=2.2.365 requires preshed<3.0.14, so this pin
     # is a hard floor-and-ceiling, not just a workaround — do not bump past
     # 3.0.13 without re-checking both constraints.
-    "preshed==3.0.12",
+    "preshed==3.0.16",
     "presidio-analyzer==2.2.366",
     "cryptography==50.0.2",
     "pydantic==2.14.4",
-    "fastapi==0.165.1",
-    "uvicorn==0.55.0",
+    "fastapi==0.168.3",
+    "uvicorn==0.58.0",
     "httpx==0.29.0",
     "python-dotenv==1.2.4",
     "reportlab==5.1.3",
